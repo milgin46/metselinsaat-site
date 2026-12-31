@@ -15,19 +15,6 @@ const PROJE={
   [A,B,C,Z].forEach(b=>{cephe(b,2.2,st);parapet(b,"kum2",1.1)});
   add("kum",.6,0,20.4,1.4,14.4,1.2,2.5,2.8);add("kum",9.4,0,20.4,1.4,14.4,1.2,2.5,2.8);
   klima(A,4);klima(C,3);basamak(5,20.4,8);add("kara",5,3.9,22,10,.35,4,2.9,3.05,D)}},
- // 78×42×2 + sahne kulesi 30×27,6 = 7.380 m²
- giresun:{yaw:-.45,yog:.6,kur({add,karkas,cephe,parapet,klima,basamak,LI,ia,D}){
-  const A={x0:-39,x1:39,z0:-21,z1:21,n:2,H:5.6};karkas(A);
-  const st=e=>{const{u,g,i,c,f,y,H,a,ad,koy}=e,o=ad==="on"&&u>-22&&u<26,k=ad!=="on"&&(i%4>1);
-   if(o){koy("cam",u,y+.1,-.3,g-.05,H-.2,.12,a,a+.12);if(LI(.8))koy("isik",u,y+.3,-.9,g-.1,H-.7,.1,...ia());for(let k=0;k<3;k++)koy("isk",u-g/2+g*(k+.5)/3,y+H*((i*7+k*5)%5)*.09,-.12,.1,H*(.5+((i+k)%3)*.17),.12,a+.12,a+.3)}
-   else{koy(k||ad==="on"?"tugla":"trav",u,y,0,g+.02,H,.4,a,a+.2);if(k){koy("isik",u,y+1.2,.16,g*.5,H-2.6,.12,...ia());koy("cam",u,y+1,.2,g*.6,H-2.2,.14,a+.2,a+.3)}}};
-  cephe(A,2.6,st);
-  add("trav",0,10.2,21.2,78.8,1.9,1.6,2.7,2.92,D);add("trav",0,10.2,-21.1,78.8,1.9,1.2,2.7,2.92,D);for(const x of[-39.1,39.1])add("trav",x,10.2,0,1.2,1.9,43,2.7,2.92,D);add("zar",0,11.2,0,77,.15,41,2.75,2.9);
-  add("trav",-31,0,22.4,15,13.4,4,2.35,2.8);add("trav",34,0,23,11,13.8,5.4,2.35,2.8);
-  for(const x of[-22,-4,10,26])add("tugla",x,0,21.4,2.2,10.4,1.4,2.3,2.65);
-  add("altin",34,9.6,25.75,2.2,2.2,.12,3.2,3.4,D);for(let i=0;i<3;i++)add("altin",34,8.5-i*.75,25.75,6-i*.6,.34,.1,3.25,3.45,D);
-  add("beton",0,11.2,-6,29,6.4,26.6,1.9,2.15);add("gri",0,11.3,-6,30,7,27.6,2.6,2.9);for(let i=0;i<15;i++)add("isk",-14+i*2,11.4,7.95,.18,6.7,.2,2.8,2.95);add("gri",-20,11.3,-4,10,3.2,20,2.65,2.9);
-  add("kara",8,4.6,24.4,24,.35,6,2.9,3.05,D);for(const x of[-3,8,19])add("kara",x,-.1,26.8,.3,4.7,.3,2.85,3);basamak(4,21.6,42,5)}},
  // orta 20×20×4 + sağ 36×20×2 + sol 24×20×2 = 4.000 m²
  istiklal:{yaw:-.35,yog:.6,kur({add,karkas,cephe,kirma,basamak,LI,ia,D}){
   const A={x0:-10,x1:10,z0:-9,z1:11,n:4,H:3.9},B={x0:10,x1:46,z0:-12,z1:8,n:2,H:4.6,kapali:["sol"]},C={x0:-34,x1:-10,z0:-12,z1:8,n:2,H:4.2,kapali:["sag"]};[A,B,C].forEach(karkas);
